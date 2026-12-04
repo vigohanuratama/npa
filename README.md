@@ -1,5 +1,7 @@
 # AI-Assisted Red Team / Blue Team Lab
 
+> **Mulai dari [docs/SETUP.md](docs/SETUP.md).** Setup sekarang: Juice Shop native di `:3001` + proxy Blue Team di `:8081`, tanpa Docker/DVWA. Bagian di bawah ini rencana awal (Docker) dan sudah tidak dipakai.
+
 Proof-of-concept for automating offensive (Red) and defensive (Blue) security work with AI models,
 against **intentionally vulnerable targets running on your own machine only**.
 
