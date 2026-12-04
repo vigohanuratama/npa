@@ -1,0 +1,8 @@
+# Local model through LiteLLM. sgpt is not optimized for local models, so expect rough edges.
+OPENAI_API_KEY=ollama
+API_BASE_URL=http://localhost:11434
+DEFAULT_MODEL=ollama/__MODEL__
+USE_LITELLM=true
+DEFAULT_EXECUTE_SHELL_CMD=false
+CACHE=true
+REQUEST_TIMEOUT=120

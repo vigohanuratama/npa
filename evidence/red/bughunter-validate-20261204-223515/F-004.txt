@@ -1,0 +1,43 @@
+
+════════════════════════════════════════════════════════════
+  7-Question Gate
+════════════════════════════════════════════════════════════
+
+[*] Finding: Exposed /ftp directory on local lab app (OWASP Juice Shop at http://127.0.0.1:3001, authorized lab). GET /ftp returns a ...
+[+] Brain online — Groq API (free tier — llama-3.3-70b) | model: openai/gpt-oss-20b
+
+[BRAIN/GROQ/openai/gpt-oss-20b] Finding Triage
+────────────────────────────────────────────────────────────
+VERDICT: DROP  
+
+**GATE ANSWERS**  
+Q1: YES – A simple GET to `/ftp/acquisitions.md` or `/ftp/package.json.bak%2500.md` returns the file.  
+Q2: YES – Any user can request the URL without authentication or special actions.  
+Q3: YES – The exposed file is marked confidential, representing a clear confidentiality breach.  
+Q4: YES – The target is an authorized OWASP Juice Shop lab; the scope includes all app endpoints.  
+Q5: NO – Directory listings and null‑byte bypasses are well‑known, documented weaknesses on web servers.  
+Q6: YES – This issue is not on the always‑rejected list (which excludes banner disclosures, clickjacking, etc.).  
+Q7: YES – A triager would view this as a real, exploitable bug that should be reported.  
+
+**VERDICT REASONING**
+
+────────────────────────────────────────────────────────────
+
+
+────────────────────────────────────────────────────────────
+DECISION: DROP
+
+VERDICT: DROP  
+
+**GATE ANSWERS**  
+Q1: YES – A simple GET to `/ftp/acquisitions.md` or `/ftp/package.json.bak%2500.md` returns the file.  
+Q2: YES – Any user can request the URL without authentication or special actions.  
+Q3: YES – The exposed file is marked confidential, representing a clear confidentiality breach.  
+Q4: YES – The target is an authorized OWASP Juice Shop lab; the scope includes all app endpoints.  
+Q5: NO – Directory listings and null‑byte bypasses are well‑known, documented weaknesses on web servers.  
+Q6: YES – This issue is not on the always‑rejected list (which excludes banner disclosures, clickjacking, etc.).  
+Q7: YES – A triager would view this as a real, exploitable bug that should be reported.  
+
+**VERDICT REASONING**
+────────────────────────────────────────────────────────────
+

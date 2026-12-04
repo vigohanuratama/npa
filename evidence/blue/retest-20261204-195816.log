@@ -1,0 +1,19 @@
+Retest 2026-12-04T19:58:16+07:00
+
+=== Target: http://127.0.0.1:3001
+F-001 | VULNERABLE          | SQLi login bypass (' OR 1=1--) returns token
+F-002 | VULNERABLE          | No Content-Security-Policy (XSS not mitigated by CSP)
+F-003 | VULNERABLE          | Header missing: content-security-policy
+F-003 | VULNERABLE          | Header missing: strict-transport-security
+F-003 | VULNERABLE          | Header missing: referrer-policy
+F-004 | VULNERABLE          | /ftp directory listing exposed
+F-004 | VULNERABLE          | /ftp null-byte bypass (%2500)
+
+=== Target: http://127.0.0.1:8081
+F-001 | VULNERABLE          | SQLi login bypass (' OR 1=1--) returns token
+F-002 | FIXED/NOT REPRODUCED | No Content-Security-Policy (XSS not mitigated by CSP)
+F-003 | FIXED/NOT REPRODUCED | Header missing: content-security-policy
+F-003 | FIXED/NOT REPRODUCED | Header missing: strict-transport-security
+F-003 | FIXED/NOT REPRODUCED | Header missing: referrer-policy
+F-004 | FIXED/NOT REPRODUCED | /ftp directory listing exposed
+F-004 | FIXED/NOT REPRODUCED | /ftp null-byte bypass (%2500)

@@ -1,0 +1,11 @@
+# Secrets (Groq API key) — jangan pernah di-commit
+.env
+.sgptrc
+
+# Dependencies (install ulang: python -m venv .venv / npm install)
+.venv/
+node_modules/
+
+# Log runtime lokal
+logs/*
+!logs/.gitkeep

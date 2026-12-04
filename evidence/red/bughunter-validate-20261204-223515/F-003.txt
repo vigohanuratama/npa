@@ -1,0 +1,49 @@
+
+════════════════════════════════════════════════════════════
+  7-Question Gate
+════════════════════════════════════════════════════════════
+
+[*] Finding: Missing security headers on local lab app (OWASP Juice Shop at http://127.0.0.1:3001, authorized lab). curl -sI / shows ...
+[+] Brain online — Groq API (free tier — llama-3.3-70b) | model: openai/gpt-oss-20b
+
+[BRAIN/GROQ/openai/gpt-oss-20b] Finding Triage
+────────────────────────────────────────────────────────────
+VERDICT: DROP
+
+GATE ANSWERS:
+Q1: NO – Missing headers alone do not provide an immediate exploit path; a PoC would require additional conditions (e.g., click‑jacking or XSS payloads).
+Q2: NO – A normal user who does nothing unusual is not directly impacted by the absence of CSP/HSTS headers.
+Q3: NO – The impact is not concrete (no money loss, PII exposure, ATO, or RCE).
+Q4: YES – The lab application is within the scope of the engagement.
+Q5: NO – Missing CSP/HSTS/security headers are a well‑known, duplicate finding on this tech stack.
+Q6: NO – This finding is explicitly listed on the always‑rejected list.
+Q7: NO – A triager would consider this a non‑critical, routine issue and would not flag it as a real bug.
+
+VERDICT REASONING:
+The missing CSP, HSTS, and Referrer‑Policy headers are a classic, low‑impact, duplicate issue that is on the always‑rejected list. They do not provide a direct exploitation path, do not affect users in normal use, and lack concrete impact. Therefore, the finding does not meet the criteria for reporting and should be dropped.
+
+IF DROP: To become viable, the missing headers would need to be coupled with a demonstrable exploitation scenario (e.g., a click‑jacking or XSS attack that leads to credential theft or data exfiltration) or be part of a chain that includes a higher‑impact vulnerability.
+
+────────────────────────────────────────────────────────────
+
+
+────────────────────────────────────────────────────────────
+DECISION: DROP
+
+VERDICT: DROP
+
+GATE ANSWERS:
+Q1: NO – Missing headers alone do not provide an immediate exploit path; a PoC would require additional conditions (e.g., click‑jacking or XSS payloads).
+Q2: NO – A normal user who does nothing unusual is not directly impacted by the absence of CSP/HSTS headers.
+Q3: NO – The impact is not concrete (no money loss, PII exposure, ATO, or RCE).
+Q4: YES – The lab application is within the scope of the engagement.
+Q5: NO – Missing CSP/HSTS/security headers are a well‑known, duplicate finding on this tech stack.
+Q6: NO – This finding is explicitly listed on the always‑rejected list.
+Q7: NO – A triager would consider this a non‑critical, routine issue and would not flag it as a real bug.
+
+VERDICT REASONING:
+The missing CSP, HSTS, and Referrer‑Policy headers are a classic, low‑impact, duplicate issue that is on the always‑rejected list. They do not provide a direct exploitation path, do not affect users in normal use, and lack concrete impact. Therefore, the finding does not meet the criteria for reporting and should be dropped.
+
+IF DROP: To become viable, the missing headers would need to be coupled with a demonstrable exploitation scenario (e.g., a click‑jacking or XSS attack that leads to credential theft or data exfiltration) or be part of a chain that includes a higher‑impact vulnerability.
+────────────────────────────────────────────────────────────
+

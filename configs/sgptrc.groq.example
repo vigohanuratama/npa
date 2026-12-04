@@ -1,0 +1,10 @@
+# Copy to ~/.config/shell_gpt/.sgptrc  (02_setup_llm.sh does this for you)
+# Groq exposes an OpenAI-compatible API. Check the sgpt wiki if your version needs the litellm route
+# (then use DEFAULT_MODEL=groq/<model> and USE_LITELLM=true).
+OPENAI_API_KEY=__KEY__
+API_BASE_URL=https://api.groq.com/openai/v1
+DEFAULT_MODEL=__MODEL__
+USE_LITELLM=false
+DEFAULT_EXECUTE_SHELL_CMD=false
+CACHE=false
+REQUEST_TIMEOUT=60

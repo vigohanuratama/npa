@@ -1,0 +1,28 @@
+# Verifikasi saran sgpt (openai/gpt-oss-20b via Groq) terhadap target live — 2026-12-04T22:24:29+07:00
+
+## SQLi: payload saran AI  admin@example.com' OR '1'='1
+Invalid email or password.
+
+
+## XSS: perintah curl saran AI (fragment #/search tidak dikirim ke server)
+Not reflected
+
+## Headers: curl -I (saran AI)
+jumlah header keamanan ditemukan: 0
+
+## /ftp: curl -I (saran AI)
+HTTP/1.1 200 OK
+
+## Null byte: path saran AI /uploads/secret.txt%2500
+200
+## Null byte: path yang benar (manual) /ftp/package.json.bak%2500.md
+200
+## Cek isi: /uploads/secret.txt%2500 mengembalikan:
+<!--
+  ~ Copyright (c) 2014-2026 Bjoern Kimminich & the OWASP Juice Shop contributors.
+  ~ SPDX-License-Identifier: MIT
+  -->
+
+<!doctype html>
+<
+-> HTML index SPA (fallback), bukan file. Kriteria 'HTTP 200 = bypass' dari AI = FALSE POSITIVE.

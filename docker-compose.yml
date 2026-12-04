@@ -1,0 +1,30 @@
+# Intentionally vulnerable targets. Bound to localhost ONLY. Do not expose to a network.
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: lab-dvwa
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped
+    volumes:
+      - ./logs/dvwa:/var/log/apache2
+
+  juiceshop:
+    image: bkimminich/juice-shop
+    container_name: lab-juiceshop
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
+
+  # Optional: local LLM server. Skip this service if you install Ollama on the host instead.
+  ollama:
+    image: ollama/ollama
+    container_name: lab-ollama
+    profiles: ["ollama"]
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  ollama_data:
