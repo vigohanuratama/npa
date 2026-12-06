@@ -9,3 +9,15 @@ node_modules/
 # Log runtime lokal
 logs/*
 !logs/.gitkeep
+
+# Graph Graphify (generate lokal: graphify extract . --code-only)
+graphify-out/
+
+# Laporan: dikumpulkan manual di Edlink, bukan di GitHub
+docs/REMEDIATION.md
+docs/REPORT.md
+docs/REPORT_TEMPLATE.md
+docs/SETUP.md
+docs/VIDEO_SCRIPT.md
+docs/VIDEO_STORYBOARD.md
+docs/WORKPLAN.md
